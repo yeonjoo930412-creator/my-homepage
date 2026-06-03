@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>전연주</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Helvetica Neue', sans-serif;
+      background: #f4f4f4;
+      color: #111111;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 24px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 480px;
+      width: 100%;
+      background: #ffffff;
+      border: 1px solid #e5e5e5;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    /* Header */
+    .header {
+      background: #111111;
+      color: #ffffff;
+      padding: 40px 36px;
+    }
+
+    .header h1 {
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 10px;
+    }
+
+    .header .intro {
+      font-size: 15px;
+      font-weight: 400;
+      color: #b5b5b5;
+    }
+
+    /* Sections */
+    .section {
+      padding: 32px 36px;
+      border-bottom: 1px solid #eeeeee;
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    .label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #aaaaaa;
+      margin-bottom: 18px;
+    }
+
+    .likes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .like-item {
+      font-size: 15px;
+      font-weight: 500;
+      padding: 8px 16px;
+      background: #f4f4f4;
+      border-radius: 999px;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .contact-key {
+      font-size: 13px;
+      font-weight: 600;
+      color: #888888;
+      min-width: 80px;
+    }
+
+    .contact-row a {
+      font-size: 15px;
+      font-weight: 500;
+      color: #111111;
+      text-decoration: none;
+      border-bottom: 1px solid #cccccc;
+      padding-bottom: 1px;
+      transition: border-color 0.2s ease;
+      word-break: break-all;
+    }
+
+    .contact-row a:hover {
+      border-color: #111111;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>전연주</h1>
+      <p class="intro">부산에 사는 30대 여자</p>
+    </header>
+
+    <section class="section">
+      <p class="label">Likes</p>
+      <div class="likes">
+        <span class="like-item">여행</span>
+        <span class="like-item">글쓰기</span>
+        <span class="like-item">만들기</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="label">Contact</p>
+      <div class="contact-list">
+        <div class="contact-row">
+          <span class="contact-key">Instagram</span>
+          <a href="https://instagram.com/yeonoo_j" target="_blank">@yeonoo_j</a>
+        </div>
+        <div class="contact-row">
+          <span class="contact-key">Blog</span>
+          <a href="https://m.blog.naver.com/yeonjoo_v" target="_blank">m.blog.naver.com/yeonjoo_v</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
